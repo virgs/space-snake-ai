@@ -75,7 +75,7 @@
     "globals": "^16.0.0",
     "prettier": "^3.5.3",
     "sass": "^1.87.0",
-    "terser": "^5.28.1",
+    "terser": "^5.51.4",
     "ts-node": "^10.9.0",
     "typescript": "~5.7.2",
     "typescript-eslint": "^8.26.1",
